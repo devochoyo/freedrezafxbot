@@ -121,7 +121,7 @@ if (configured) {
         else deleteDoc(ch.doc.ref).catch(() => {});      // unreadable delivery: drop it
       });
       drainInbox();
-    }, () => {});                                          // no permission / offline: the scanner sync is optional, stay quiet
+    }, (e) => { console.warn("scanner inbox:", e.code); status("Scanner inbox: " + (e.code || "error")); });
   }
   async function drainInbox() {
     const ids = Object.keys(inboxQueue);
