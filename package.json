@@ -4,11 +4,14 @@
   "private": true,
   "main": "server.js",
   "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" },
+  "engines": { "node": "20.x" },
   "dependencies": {
-    "@resvg/resvg-js": "^2.6.2",
+    "@resvg/resvg-js": "2.6.2",
     "dejavu-fonts-ttf": "^2.37.3",
     "firebase-admin": "^12.7.0",
     "ws": "^8.18.0"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js-linux-x64-gnu": "2.6.2"
   }
 }
